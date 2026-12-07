@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"type": "string"}
+        },
+        "required": ["name", "type"]
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {"type": "string"},
+          "relation": {"type": "string"},
+          "target": {"type": "string"}
+        },
+        "required": ["source", "relation", "target"]
+      }
+    }
+  },
+  "required": ["entities", "relationships"]
+}
